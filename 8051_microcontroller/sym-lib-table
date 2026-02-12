@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "AT89S52-24PU")(type "KiCad")(uri "/home/nano/pcb_design/AT89S52-24PU/AT89S52-24PU.kicad_sym")(options "")(descr ""))
+)
